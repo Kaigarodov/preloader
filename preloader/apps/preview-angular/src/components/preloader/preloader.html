@@ -1,0 +1,5 @@
+@let progress = preloaderService.progress$ | async;
+<h2>Preloader</h2>
+<p>{{progress}}</p>
+
+<button (click)="preloaderService.start()">start</button>
